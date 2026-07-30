@@ -10,7 +10,7 @@ export default function TrayApp() {
   };
 
   return (
-    <div className="flex h-screen flex-col bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
+    <div className="flex h-screen flex-col overflow-hidden rounded-xl bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
       <header className="flex items-center justify-between border-b border-neutral-200 px-3 py-2 dark:border-neutral-800">
         <span className="text-xs font-semibold">db-connect</span>
         <button onClick={openMainWindow} className="text-xs text-blue-600 hover:underline dark:text-blue-400">
